@@ -29,7 +29,7 @@ Torch y OpenCV
 
 Clonar el repositorio:
 
-git clone https://github.com/usuario/thrips_detector.git
+git clone https://github.com/mvelazco12/thesis_project.git
 
 
 
